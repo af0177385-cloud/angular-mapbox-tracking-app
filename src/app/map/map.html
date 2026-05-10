@@ -1,0 +1,15 @@
+<div class="map-container">
+
+  <div class="fake-map">
+
+    <div class="marker" (click)="onMarkerClick()">
+      📍
+    </div>
+
+  </div>
+
+  <div *ngIf="showMessage" class="popup">
+    Marker clicado correctamente
+  </div>
+
+</div>

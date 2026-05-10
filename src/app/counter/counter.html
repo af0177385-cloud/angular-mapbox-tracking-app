@@ -1,0 +1,22 @@
+<div
+  [@grow]="currentState"
+  style="
+    padding:20px;
+    width:220px;
+    text-align:center;
+    border:1px solid black;
+    margin-top:20px;
+  "
+>
+
+  <h2>Redux Clicks: {{ clicks }}</h2>
+
+  <button
+    appTracking
+    trackingTag="counter-button"
+    (click)="increase()"
+  >
+    Click me
+  </button>
+
+</div>
